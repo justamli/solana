@@ -1,0 +1,21 @@
+{
+    "name": "Open Sesame",
+    "symbol": "OSM",
+    "description": "Open Sesame (OSM) is a multi-purpose utility token on the Solana blockchain, powering platform fees, gated access, staking, in-app currency, and creator tipping.",
+    "image": "https://raw.githubusercontent.com/justamli/solana/main/docs/osm_token_icon.png",
+    "external_url": "https://github.com/justamli/solana",
+    "attributes": [
+        {
+            "trait_type": "Token Standard",
+            "value": "SPL Token"
+        },
+        {
+            "trait_type": "Decimals",
+            "value": "6"
+        },
+        {
+            "trait_type": "Supply Model",
+            "value": "Inflationary"
+        }
+    ]
+}
